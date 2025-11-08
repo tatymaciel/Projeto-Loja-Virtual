@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Moda Praia - Loja Virtual</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <div class="logo-container">
+      <!-- 🏝️ LOGO ampliada -->
+      <img src="imagens/logo.png" 
+           alt="Logo TM Store" 
+           class="logo">
+      <h1 class="brilho"> Taty Maciel Store - Verão o Ano Todo</h1>
+    </div>
+    <input type="text" id="search" placeholder="Buscar produtos..." />
+  </header>
+
+  <!-- 🏖️ Banner -->
+  <section class="banner">
+    <img src="imagens/Banner para Site.jpg" 
+         alt="Banner TM Store">
+  </section>
+
+  <main>
+    <section class="produtos">
+      <div class="produto" data-nome="Biquíni Floral Verde">
+        <img src="imagens/biquini floral verde.jpg" alt="Biquíni Floral Verde" class="imagem-produto">
+        <h3>Biquíni Floral Verde</h3>
+        <p class="detalhes">Lindo biquíni floral para arrasar na praia!</p>
+        <div class="quantidade">
+          <button class="menos">−</button>
+          <span class="valor">1</span>
+          <button class="mais">+</button>
+        </div>
+        <button class="adicionar">Adicionar ao Carrinho</button>
+        <button class="ver-detalhes">Ver Detalhes</button>
+      </div>
+
+      <div class="produto" data-nome="Biquini Floral Azul">
+        <img src="imagens/biquini floral azul.jpg" alt="Biquini Floral Azul" class="imagem-produto">
+        <h3>Biquini Floral Azul</h3>
+        <p class="detalhes">Biquini azul marinho com tecido resistente à água salgada.</p>
+        <div class="quantidade">
+          <button class="menos">−</button>
+          <span class="valor">1</span>
+          <button class="mais">+</button>
+        </div>
+        <button class="adicionar">Adicionar ao Carrinho</button>
+        <button class="ver-detalhes">Ver Detalhes</button>
+      </div>
+    </section>
+
+    <button id="limparCarrinho" class="limpar">🗑️ Limpar Carrinho</button>
+
+    <section class="cadastro">
+      <h2 class="brilho">Cadastro</h2>
+      <form id="formCadastro">
+        <label>Email:</label>
+        <input type="email" id="email" required>
+
+        <label>Senha:</label>
+        <input type="password" id="senha" required>
+        <div id="forcaSenha"></div>
+
+        <label>Mensagem:</label>
+        <textarea id="mensagem" maxlength="100" placeholder="Escreva algo..."></textarea>
+        <p id="contador">0/100 caracteres</p>
+
+        <button type="submit">Cadastrar</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 Moda Praia - Desenvolvido para atividade de eventos JS</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
